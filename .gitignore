@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+xact.db
+venv/
+env/
+.env
+uvicorn.log
